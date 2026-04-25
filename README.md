@@ -1,11 +1,25 @@
-<div align="center">
+# CineMaster AI 🎬
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Un jeu de quiz cinématographique immersif propulsé par l'IA (Google Gemini). Devinez les films à travers des synopsis mystères, des codes emojis et des devinettes de casting.
 
-  <h1>Built with AI Studio</h2>
+## 🚀 Déploiement sur Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Ce projet est configuré pour être déployé sur Vercel en un clic.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Étapes :
+1. Connectez votre dépôt GitHub à [Vercel](https://vercel.com).
+2. Ajoutez la variable d'environnement suivante dans les paramètres Vercel :
+   - `GEMINI_API_KEY` : Votre clé API Google AI Studio.
+3. Déployez !
 
-</div>
+## ✨ Fonctionnalités
+- **Génération IA** : Les questions sont générées en temps réel par Gemini 1.5 Flash.
+- **3 Modes de jeu** : Synopsis, Emojis, et Casting.
+- **Design Premium** : Interface inspirée des salles de cinéma de luxe (Gold & Velvet).
+- **Responsive** : Compatible mobile, tablette et desktop.
+
+## 🛠️ Tech Stack
+- React + Vite
+- Tailwind CSS (v4)
+- Framer Motion (Animations)
+- Google Generative AI SDK
